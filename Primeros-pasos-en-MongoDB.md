@@ -10,3 +10,24 @@ Crear cuenta en la pagina oficial: https://www.mongodb.com/
    `curl -fsSL https://www.mongodb.org/static/pgp/server-7.0.asc | \
    sudo gpg -o /usr/share/keyrings/mongodb-server-7.0.gpg \
    --dearmor`
+2. Crear un archivo de lista para MongoDB 
+`echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/7.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-7.0.list`
+
+3. Recarga de la base de datos de paquetes locales`sudo apt-get update`
+
+4. Instalar los paquetes MongoDB `sudo apt-get install -y mongodb-org` 
+![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/3a60c62e-cf5e-44be-8d20-b03f61e2b013)
+
+
+PROCESO COMPLETADO
+
+![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/811856d8-95c4-43ea-8711-fa94535c9242)
+
+
+## Instalacion de Interfaz grafica
+
+MongoDB Compass
+
+Muy importante las formas de poder interactuar con las bases de datos tenemos MongoDB ssh y Mongo compass en este caso nos inclinamos por esta opcion ya que nos ofrece como principal ventaja una interfaz grafica amigable.
+
+https://www.mongodb.com/docs/compass/current/install/
