@@ -33,4 +33,8 @@ Lo instalaremos usando la guia de la documentacion oficial de MongoDB https://ww
 
 1. Descargar MongoDB Compass `wget https://downloads.mongodb.com/compass/mongodb-compass_1.43.0_amd64.deb`
 2. Instalar `sudo dpkg -i mongodb-compass_1.43.0_amd64.deb`
-3. Iniciar `mongodb-compass` o buscarlo dentro de nuestras aplicaciones  
+3. Iniciar `mongodb-compass` o buscarlo dentro de nuestras aplicaciones 
+
+PROCESO COMPLETADO
+![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/cf59ef6e-8eac-4b95-ab86-284c7ae5f768)
+ 
