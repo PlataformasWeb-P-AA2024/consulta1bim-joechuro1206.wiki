@@ -1,3 +1,21 @@
+## Mongo DB
+
+¿Qué es mongoDB?
+![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/c6bec9fb-6906-494d-84d6-8f5ee5281164)
+Es un sistema de base de datos NoSQL orientado a documentos de código abierto y escrito en C++, que en lugar de guardar los datos en tablas lo hace en estructuras de datos BSON (similar a JSON) con un esquema dinámico. Al ser un proyecto de código abierto, sus binarios están disponibles para los sistemas operativos Windows, GNU/Linux, OS X y Solaris y es usado en múltiples proyectos o implementaciones en empresas como MTV Network, Craigslist, BCI o Foursquare.
+
+Caracteristas de mongoDB
+* Flexibilidad: A diferencia de las bases de datos tradicionales, MongoDB no te obliga a definir un esquema rígido para tus datos. Esto significa que puedes almacenar cualquier tipo de información, incluso si cambia con el tiempo, sin necesidad de reestructurar toda la base de datos.
+* Escalabilidad: MongoDB está diseñada para crecer contigo. Puedes agregar fácilmente más servidores a tu sistema para distribuir la carga de trabajo y manejar grandes volúmenes de datos.
+* Alto rendimiento: MongoDB es conocida por su velocidad y eficiencia. Gracias a su arquitectura orientada a documentos y a su uso de índices, puede realizar consultas complejas y recuperar datos rápidamente, incluso con conjuntos de datos muy grandes.
+
+¿Qué son las colecciones?
+Una colección MongoDB es un conjunto de documentos que comparten características comunes.
+* Los documentos son estructuras de datos similares a JSON que almacenan la información individual.
+* Las colecciones no tienen un esquema definido, lo que significa que cada documento puede tener campos diferentes y estructuras diferentes.
+Puedes crear tantas colecciones como necesites dentro de una base de datos.
+![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/01350667-ef93-461a-a546-ef1600122018)
+
 ## Proceso de intalación
 
 Crear cuenta en la pagina oficial: https://www.mongodb.com/
@@ -38,3 +56,8 @@ Lo instalaremos usando la guia de la documentacion oficial de MongoDB https://ww
 PROCESO COMPLETADO
 ![imagen](https://github.com/PlataformasWeb-P-AA2024/consulta1bim-joechuro1206/assets/159073776/cf59ef6e-8eac-4b95-ab86-284c7ae5f768)
  
+## Referecias
+
+MongoDB. (s. f.). MongoDB. Recuperado de https://www.mongodb.com/
+MongoDB. (s. f.). MongoDB Documentation. Recuperado de https://www.mongodb.com/docs/
+MongoDB. (s. f.). MongoDB Learn. Recuperado de https://learn.mongodb.com/
