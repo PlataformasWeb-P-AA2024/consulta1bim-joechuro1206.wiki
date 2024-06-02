@@ -29,5 +29,8 @@ PROCESO COMPLETADO
 MongoDB Compass
 
 Muy importante las formas de poder interactuar con las bases de datos tenemos MongoDB ssh y Mongo compass en este caso nos inclinamos por esta opcion ya que nos ofrece como principal ventaja una interfaz grafica amigable.
+Lo instalaremos usando la guia de la documentacion oficial de MongoDB https://www.mongodb.com/docs/compass/current/install/
 
-https://www.mongodb.com/docs/compass/current/install/
+1. Descargar MongoDB Compass `wget https://downloads.mongodb.com/compass/mongodb-compass_1.43.0_amd64.deb`
+2. Instalar `sudo dpkg -i mongodb-compass_1.43.0_amd64.deb`
+3. Iniciar `mongodb-compass` o buscarlo dentro de nuestras aplicaciones  
